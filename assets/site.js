@@ -14,7 +14,7 @@
     : m === 7 || m === 8 ? "MID-SUMMER BLACKTOP DRIVEWAYS · RESTORE & PROTECT YOUR DRIVEWAY"
     : m === 9 ? "PRE-WINTER ASPHALT DEFENSE · BEAT THE WINTER DAMAGE"
     : m === 10 ? "THE COLD IS APPROACHING! · PROTECT YOUR DRIVEWAY BEFORE SALT & PLOW SEASON"
-    : "SEASON CLOSED FOR APPLICATION · GET YOUR SPRING QUOTE NOW TO BE FIRST ON THE SCHEDULE";
+    : "GET YOUR SPRING QUOTE NOW TO BE FIRST ON THE SCHEDULE";
   if (year) year.textContent = String(now.getFullYear());
 
   /* ---------- seasonal menu link: Christmas lights, August through January ---------- */
